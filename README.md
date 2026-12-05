@@ -8,4 +8,11 @@ brew trust sylvanfranklin/raymarch   # newer Homebrew only loads casks from trus
 brew install --cask raymarch
 ```
 
-Releases are published with `make release` in the Raymarch repository, which updates `Casks/raymarch.rb`.
+Transcription plugin, [raymarch-transcribe](https://github.com/SylvanFranklin/raymarch-transcribe):
+
+```sh
+brew install sylvanfranklin/raymarch/raymarch-transcribe
+```
+
+Releases are published with `make release` in each repository, which updates `Casks/raymarch.rb` or
+`Formula/raymarch-transcribe.rb`.
