@@ -1,6 +1,6 @@
 cask "raymarch" do
-  version "0.1.204"
-  sha256 "7f87ceaa689b9b9e9330d7d9f268cd2039e556603dc815945f2f5ef0dfe0a190"
+  version "0.1.207"
+  sha256 "064fcc8346aea6c743939dbbb418b51ae3a07d16db819ca6f0470baae700e2b6"
 
   url "https://github.com/SylvanFranklin/raymarch/releases/download/v#{version}/Raymarch-#{version}.zip"
   name "Raymarch"
