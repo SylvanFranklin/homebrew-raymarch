@@ -28,4 +28,10 @@ cask "raymarch" do
     "~/.config/raymarch",
     "~/.local/share/raymarch",
   ]
+
+  caveats <<~EOS
+    Passwords and dictation are plugins. Install the ones you use:
+      brew install sylvanfranklin/raymarch/raymarch-vault
+      brew install sylvanfranklin/raymarch/raymarch-transcribe
+  EOS
 end
