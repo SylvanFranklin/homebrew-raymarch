@@ -23,7 +23,8 @@ brew install sylvanfranklin/raymarch/raymarch-transcribe
 [Raymarch Cursor FX](https://github.com/SylvanFranklin/raymarch-cursor-fx) adds six cursor effects. Use its menu bar picker or enable **cursor** in `raymarch:extensions` and run `cursor:effects`.
 
 ```sh
-brew install --cask sylvanfranklin/raymarch/raymarch-cursor-fx
+brew install sylvanfranklin/raymarch/raymarch-cursor-fx
+raymarch-cursor-fx
 ```
 
-Raymarch, Vault and Transcribe update their packages with `make release`. The raymarch-vault binaries are releases of this repository. For Cursor FX, publish the universal ZIP from `make package` and update the version and SHA-256 in `Casks/raymarch-cursor-fx.rb`.
+Raymarch, Vault and Transcribe update their packages with `make release`. The raymarch-vault binaries are releases of this repository. Cursor FX builds locally from the tagged source. For each release, update the source archive URL and SHA-256 in `Formula/raymarch-cursor-fx.rb`.

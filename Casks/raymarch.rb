@@ -33,6 +33,6 @@ cask "raymarch" do
     Install the optional companions you use:
       brew install sylvanfranklin/raymarch/raymarch-vault
       brew install sylvanfranklin/raymarch/raymarch-transcribe
-      brew install --cask sylvanfranklin/raymarch/raymarch-cursor-fx
+      brew install sylvanfranklin/raymarch/raymarch-cursor-fx
   EOS
 end
