@@ -20,5 +20,10 @@ Transcription plugin, [raymarch-transcribe](https://github.com/SylvanFranklin/ra
 brew install sylvanfranklin/raymarch/raymarch-transcribe
 ```
 
-Releases are published with `make release` in each repository, which updates `Casks/raymarch.rb`,
-`Formula/raymarch-vault.rb` or `Formula/raymarch-transcribe.rb`. The raymarch-vault binaries are releases of this repository.
+[Raymarch Cursor FX](https://github.com/SylvanFranklin/raymarch-cursor-fx) adds six cursor effects. Use its menu bar picker or enable **cursor** in `raymarch:extensions` and run `cursor:effects`.
+
+```sh
+brew install --cask sylvanfranklin/raymarch/raymarch-cursor-fx
+```
+
+Raymarch, Vault and Transcribe update their packages with `make release`. The raymarch-vault binaries are releases of this repository. For Cursor FX, publish the universal ZIP from `make package` and update the version and SHA-256 in `Casks/raymarch-cursor-fx.rb`.

@@ -30,8 +30,9 @@ cask "raymarch" do
   ]
 
   caveats <<~EOS
-    Passwords and dictation are plugins. Install the ones you use:
+    Install the optional companions you use:
       brew install sylvanfranklin/raymarch/raymarch-vault
       brew install sylvanfranklin/raymarch/raymarch-transcribe
+      brew install --cask sylvanfranklin/raymarch/raymarch-cursor-fx
   EOS
 end
