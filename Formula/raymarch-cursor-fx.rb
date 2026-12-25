@@ -1,8 +1,8 @@
 class RaymarchCursorFx < Formula
   desc "Click-through cursor effects for the menu bar and Raymarch"
   homepage "https://github.com/SylvanFranklin/raymarch-cursor-fx"
-  url "https://github.com/SylvanFranklin/raymarch-cursor-fx/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "c4d139a4d3edc46f47d214a8220d7cbd544096cd57200ce63383975fee8d39e9"
+  url "https://github.com/SylvanFranklin/raymarch-cursor-fx/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "a05fa2b7d0757b18af59829a8c27b1a9e58b8ff9e8ba0a3cf11fbe1551ea39f7"
 
   depends_on macos: :sonoma
 
